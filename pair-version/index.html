@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Task Manager</h1>
+      </header>
+
+      <section class="input-area">
+        <input id="task-input" type="text" placeholder="Enter a task" aria-label="Task title">
+        <button id="add-btn">Add</button>
+      </section>
+
+      <section class="filters">
+        <button data-filter="all" class="filter active">All</button>
+        <button data-filter="active" class="filter">Active</button>
+        <button data-filter="completed" class="filter">Completed</button>
+      </section>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+      <footer class="count">0 tasks remaining</footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
